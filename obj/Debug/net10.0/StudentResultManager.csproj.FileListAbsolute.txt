@@ -1,0 +1,14 @@
+C:\Users\kshit\Desktop\StudentResultManager\bin\Debug\net10.0\StudentResultManager.exe
+C:\Users\kshit\Desktop\StudentResultManager\bin\Debug\net10.0\StudentResultManager.deps.json
+C:\Users\kshit\Desktop\StudentResultManager\bin\Debug\net10.0\StudentResultManager.runtimeconfig.json
+C:\Users\kshit\Desktop\StudentResultManager\bin\Debug\net10.0\StudentResultManager.dll
+C:\Users\kshit\Desktop\StudentResultManager\bin\Debug\net10.0\StudentResultManager.pdb
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.AssemblyInfoInputs.cache
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.AssemblyInfo.cs
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.csproj.CoreCompileInputs.cache
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.dll
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\refint\StudentResultManager.dll
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.pdb
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\StudentResultManager.genruntimeconfig.cache
+C:\Users\kshit\Desktop\StudentResultManager\obj\Debug\net10.0\ref\StudentResultManager.dll
